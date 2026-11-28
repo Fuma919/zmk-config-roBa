@@ -104,10 +104,10 @@
 
         ARR_SYM {
             bindings = <
-&kp LG(MINUS)  &kp LG(LS(LEFT_BRACKET))  &kp UP_ARROW  &kp LG(LS(RIGHT_BRACKET))  &kp LG(PLUS)                         &kp APOS       &kp DOUBLE_QUOTES  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH
-&kp LEFT_GUI   &kp LEFT_ARROW            &kp DOWN      &kp RIGHT_ARROW            &trans        &trans      &kp EXCL   &kp GRAVE      &kp CAPS           &kp LBKT              &kp RIGHT_BRACKET      &trans
-&trans         &trans                    &trans        &trans                     &trans        &trans      &kp CARET  &kp AMPERSAND  &kp DOLLAR         &trans                &trans                 &kp EQUAL
-&trans         &trans                    &trans        &trans                     &trans        &trans      &kp DEL    &trans                                                                         &kp DOT
+&kp LG(MINUS)     &kp LG(LS(LEFT_BRACKET))  &kp UP_ARROW  &kp LG(LS(RIGHT_BRACKET))  &kp LG(PLUS)                         &kp APOS       &kp DOUBLE_QUOTES  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH
+&kp LEFT_CONTROL  &kp LEFT_ARROW            &kp DOWN      &kp RIGHT_ARROW            &trans        &trans      &kp EXCL   &kp GRAVE      &kp CAPS           &kp LBKT              &kp RIGHT_BRACKET      &trans
+&trans            &trans                    &trans        &trans                     &trans        &trans      &kp CARET  &kp AMPERSAND  &kp DOLLAR         &trans                &trans                 &kp TILDE
+&trans            &trans                    &trans        &trans                     &trans        &trans      &kp DEL    &kp LSHIFT                                                                     &trans
             >;
         };
 
