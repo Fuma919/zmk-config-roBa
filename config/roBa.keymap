@@ -124,10 +124,10 @@
 
         WDW_FN {
             bindings = <
-&kp C_BRI_DN         &kp C_VOL_DN  &kp UP             &kp C_VOL_UP  &kp C_BRI_UP                                  &kp F1          &kp F2           &kp F3  &kp F4  &kp F5
-&kp LEFT_CONTROL     &kp LEFT      &kp DOWN           &kp RIGHT     &kp C_PLAY_PAUSE  &trans      &kp LG(LS(N3))  &kp F6          &kp F7           &kp F8  &kp F9  &kp F10
-&kp C_VOICE_COMMAND  &trans        &kp LS(LA(LC(C)))  &kp C_VOL_DN  &kp C_VOL_UP      &trans      &kp LG(LS(N4))  &kp LG(LS(N5))  &kp PRINTSCREEN  &trans  &trans  &kp F11
-&kp LA(LC(F5))       &kp C_BRI_DN  &kp C_BRI_UP       &trans        &trans            &trans      &kp DEL         &trans                                           &kp F12
+&kp C_BRI_DN         &kp C_VOL_DN       &kp UP             &kp C_VOL_UP  &kp C_BRI_UP                                  &kp F1          &kp F2           &kp F3  &kp F4  &kp F5
+&kp LEFT_CONTROL     &kp LEFT           &kp DOWN           &kp RIGHT     &kp C_PLAY_PAUSE  &trans      &kp LG(LS(N3))  &kp F6          &kp F7           &kp F8  &kp F9  &kp F10
+&kp C_VOICE_COMMAND  &kp LA(LC(LG(J)))  &kp LS(LA(LC(C)))  &kp C_VOL_DN  &kp C_VOL_UP      &trans      &kp LG(LS(N4))  &kp LG(LS(N5))  &kp PRINTSCREEN  &trans  &trans  &kp F11
+&kp LA(LC(F5))       &kp C_BRI_DN       &kp C_BRI_UP       &trans        &trans            &trans      &kp DEL         &trans                                           &kp F12
             >;
         };
 
